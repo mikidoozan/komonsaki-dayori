@@ -20,9 +20,9 @@ python3 tools/build_issue.py --office "山田社会保険労務士事務所" --c
 ```
 (PDF出力には Google Chrome が必要。`--no-memo` で社労士向け確認メモを除外)
 
-## LPの先行登録フォームを有効にする
-`docs/site-config.js` の `endpoint`(Formspree等のURL)または `mailto`(受信アドレス)のどちらかを設定します。両方空の間は、入力内容を送信・保存せず「準備中」と表示します。
-公開時は `docs/index.html` の `noindex` 行を削除してください。
+## 先行登録の受付
+LP の先行登録は、メールソフトを開く mailto リンクです（受信先: morio.ruka.claba@gmail.com、件名「顧問先だより 先行登録」）。本文には事務所名、お名前、顧問先数の目安、ご要望の記入欄が入ります。
+公開を検索に載せたいときは、`docs/index.html` の `noindex` 行を削除してください。
 
 ## 公開
 GitHub Pages(Settings → Pages → Branch: `main` / `/docs`)。無料プランではリポジトリを Public にする必要があります。
