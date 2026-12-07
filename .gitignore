@@ -1,0 +1,6 @@
+research/*.raw
+research/*.json
+research/*.txt
+!research/url-check-*.txt
+__pycache__/
+out/
