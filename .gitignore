@@ -4,3 +4,6 @@ research/*.txt
 !research/url-check-*.txt
 __pycache__/
 out/
+
+research/nec.html
+research/nec.txt
