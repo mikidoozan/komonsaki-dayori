@@ -94,7 +94,7 @@ def build_html(office, contact, memo, badge):
     p.append(f"<div class='disc'>{e(D.DISCLAIMER)}</div>")
     if memo:
         p.append("<section class='memo'><h2>【社労士向け・顧問先には送らないでください】確認メモ</h2>"
-                 "<div class='note'>このページは配信前の確認用です。各項目をどこまで一次情報で確認したか、不確実な点を記録しています。--no-memo で出力から除外できます。</div>"
+                 "<div class='note'>このページは配信前の確認用です。各項目をどこまで一次情報で確認したか、不確実な点を記録しています。</div>"
                  "<table class='memo'><tr><th>項目</th><th>確認状況</th><th>確認内容・不確実な点</th></tr>")
         for it in D.ITEMS + [dict(no='W', title=w['title'], status='partial', memo=w['memo']) for w in D.WATCH]:
             lab, cls = STATUS[it['status']]
